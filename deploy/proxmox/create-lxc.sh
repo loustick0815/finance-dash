@@ -53,7 +53,7 @@ pct push "$CTID" "$SCRIPT_DIR/install.sh" /root/install.sh --perms 755
 cat <<EOF
 
 Container $CTID ist angelegt und läuft.
-Weiter mit der Installation (interaktiv: Deploy-Key + Passwort):
+Weiter mit der Installation (interaktiv: Login-Passwort):
 
   pct enter $CTID
   bash /root/install.sh
