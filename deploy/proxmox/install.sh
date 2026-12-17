@@ -3,7 +3,7 @@
 # (Node.js 22 + systemd, ohne Docker). Mehrfach ausführbar.
 set -euo pipefail
 
-REPO_URL="${REPO_URL:-git@github.com:loustick0815/finance_dash.git}"
+REPO_URL="${REPO_URL:-https://github.com/loustick0815/finance-dash.git}"
 BRANCH="${BRANCH:-main}"
 PORT="${PORT:-3000}"
 APP_USER="finanzmodul"
