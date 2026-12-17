@@ -71,10 +71,12 @@ pct enter <CTID>
 bash /root/install.sh
 ```
 
-Das Skript erzeugt einen SSH-Deploy-Key und zeigt den Public Key an. Diesen
-im GitHub-Repo unter *Settings → Deploy keys* **nur mit Lesezugriff**
-eintragen, dann Enter. Anschließend werden Login-Passwort und optional der
-Anthropic-Key abgefragt; `AUTH_SECRET` wird automatisch erzeugt.
+Das Skript klont das öffentliche Repository per HTTPS, ein Deploy Key ist nicht
+nötig. Für ein privates Repository `REPO_URL=git@github.com:<user>/<repo>.git`
+setzen: Dann erzeugt das Skript einen SSH-Deploy-Key, der im Repo unter
+*Settings → Deploy keys* **nur mit Lesezugriff** eingetragen wird.
+Anschließend werden Login-Passwort und optional der Anthropic-Key abgefragt;
+`AUTH_SECRET` wird automatisch erzeugt.
 
 | Was | Wo |
 |---|---|
