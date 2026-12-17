@@ -1,0 +1,13 @@
+services:
+  finanzmodul:
+    build: .
+    container_name: finanzmodul
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/data
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /data/finance.db
